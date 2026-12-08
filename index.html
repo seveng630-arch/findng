@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PLANTRESTAURANT — Sanur, Bali</title>
+<meta name="description" content="PLANTRESTAURANT is an editorial fine-dining sanctuary in the coastal forest of Sanur, Bali. Twenty-one plates, four garden zones, one evening." />
+<meta name="theme-color" content="#111310" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════ PRELOADER -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <div class="preloader__brand">
+      <span class="preloader__word">PLANTRESTAURANT</span>
+      <span class="preloader__sub">PROTOTYPE</span>
+    </div>
+    <div class="preloader__meter">
+      <span class="preloader__count" id="preCount">00</span>
+      <span class="preloader__pct">%</span>
+    </div>
+    <div class="preloader__rail"><i id="preBar"></i></div>
+    <p class="preloader__caption">Sanur Coastal Forest · Bali</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ CURTAIN -->
+<div class="wipe" id="wipe" aria-hidden="true"><span></span><span></span></div>
+
+<!-- ══════════════════════════════════════════════════════════════ NAVBAR -->
+<header class="nav" id="nav">
+  <div class="nav__shell">
+
+    <a href="#top" class="brand" data-scroll aria-label="PLANTRESTAURANT, home">
+      <span class="brand__word">PLANTRESTAURANT</span>
+      <span class="brand__sub">PROTOTYPE</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#menu"        data-scroll>Menu Book</a>
+      <a href="#sanctuary"   data-scroll>Sanctuary</a>
+      <a href="#philosophy"  data-scroll>Philosophy</a>
+      <a href="#private"     data-scroll>Private Dining</a>
+      <a href="#reserve"     data-scroll>Reserve</a>
+    </nav>
+
+    <div class="nav__tools">
+      <div class="currency" role="group" aria-label="Currency">
+        <button class="currency__btn is-active" data-currency="IDR" type="button">IDR</button>
+        <span class="currency__sep" aria-hidden="true"></span>
+        <button class="currency__btn" data-currency="USD" type="button">USD</button>
+      </div>
+      <a href="#reserve" class="btn btn--solid nav__cta" data-scroll>Reserve</a>
+      <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════════════════ MOBILE MENU -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav class="drawer__links" aria-label="Mobile">
+    <a href="#menu"       data-scroll><em>01</em> Menu Book</a>
+    <a href="#sanctuary"  data-scroll><em>02</em> Sanctuary</a>
+    <a href="#philosophy" data-scroll><em>03</em> Philosophy</a>
+    <a href="#private"    data-scroll><em>04</em> Private Dining</a>
+    <a href="#reserve"    data-scroll><em>05</em> Reserve</a>
+  </nav>
+  <div class="drawer__foot">
+    <p>Sanur Coastal Forest · Bali</p>
+    <p>Open daily · 17:00 – 23:00 WITA</p>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ════════════════════════════════════════════════════════════════ HERO -->
+<section class="hero" id="hero">
+  <div class="hero__grid">
+
+    <div class="hero__copy">
+      <p class="eyebrow" data-reveal>Sanur Coastal Forest · Bali</p>
+
+      <h1 class="hero__head" id="heroHead">
+        <span class="line">An evening kept</span>
+        <span class="line">among the trees,</span>
+        <span class="line"><em>after dark.</em></span>
+      </h1>
+
+      <p class="hero__lede" data-reveal>
+        Twenty-one plates served under banyan roots and lantern light, a short walk
+        from the Sanur shoreline. Four garden zones, three seatings, and a kitchen
+        that cooks the garden it grew in.
+      </p>
+
+      <div class="hero__actions" data-reveal>
+        <a href="#menu" class="btn btn--solid" data-scroll>Explore Menu Book</a>
+        <a href="#reserve" class="btn btn--ghost" data-scroll>Book a Sanctuary Table</a>
+      </div>
+
+      <dl class="hero__facts" data-reveal>
+        <div><dt>Seatings</dt><dd>Three nightly</dd></div>
+        <div><dt>Garden zones</dt><dd>Four</dd></div>
+        <div><dt>Distance to shore</dt><dd>400 m</dd></div>
+      </dl>
+    </div>
+
+    <figure class="hero__figure">
+      <div class="hero__frame">
+        <img src="assets/hero/assetsherohero-sanur-forest.jpg"
+             alt="The coastal forest at PLANTRESTAURANT after dark, lanterns among the banyan roots."
+             class="hero__img" id="heroImg" />
+      </div>
+      <div class="hero__inset">
+        <img src="assets/experience/assetsexperiencehead-chef.jpg"
+             alt="The head chef finishing a plate at the pass."
+             class="hero__inset-img" />
+        <figcaption>Head Chef · The Pass</figcaption>
+      </div>
+      <div class="hero__stamp" aria-hidden="true">
+        <span>Est. Sanur</span>
+        <strong>17<span>:</span>00</strong>
+        <span>Doors at dusk</span>
+      </div>
+    </figure>
+
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <i></i>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ MENU BOOK -->
+<section class="section section--paper" id="menu">
+  <div class="wrap">
+
+    <header class="section__head">
+      <div>
+        <p class="eyebrow eyebrow--ink" data-reveal>Section One</p>
+        <h2 class="h2" data-reveal>The Book-Print Menu</h2>
+        <p class="section__note" data-reveal>
+          Twenty-one plates across six chapters. Select a dish to read its provenance,
+          macros, and allergens before adding it to the evening.
+        </p>
+      </div>
+      <button class="btn btn--outline" id="openBrochure" type="button" data-reveal>
+        Download Menu Book
+      </button>
+    </header>
+
+    <div class="book" id="book">
+
+      <!-- ─── left page ─────────────────────────────────────────────── -->
+      <div class="book__left">
+
+        <div class="book__tabs" role="tablist" aria-label="Menu chapters" id="tabs"></div>
+
+        <div class="book__filters" id="filters" role="group" aria-label="Dietary filters"></div>
+
+        <div class="book__list-head">
+          <span class="folio" id="chapterIndex">01</span>
+          <span class="book__chapter" id="chapterName">Appetizers</span>
+          <span class="book__chapter-note" id="chapterNote">Small plates to open the evening</span>
+        </div>
+
+        <div class="book__list" id="menuList" role="tablist" aria-label="Dishes"></div>
+
+        <div class="book__empty" id="menuEmpty" hidden>
+          <p>No plates in this chapter match that filter.</p>
+          <button class="linkish" id="clearFilter" type="button">Show all plates</button>
+        </div>
+
+      </div>
+
+      <!-- ─── right page ────────────────────────────────────────────── -->
+      <aside class="book__right" id="showcase" aria-live="polite">
+        <div class="showcase__frame">
+          <img class="showcase__img" id="showcaseImg" src="" alt="" />
+          <div class="showcase__scrim"></div>
+          <span class="showcase__index" id="showcaseIndex">01</span>
+          <span class="showcase__chapter" id="showcaseChapter">Appetizers</span>
+        </div>
+
+        <div class="showcase__body">
+          <h3 class="showcase__title" id="showcaseTitle">—</h3>
+          <p class="showcase__desc" id="showcaseDesc">—</p>
+
+          <dl class="showcase__meta">
+            <div><dt>Calories</dt><dd id="metaKcal">—</dd></div>
+            <div><dt>Protein</dt><dd id="metaProtein">—</dd></div>
+            <div><dt>Carbs</dt><dd id="metaCarbs">—</dd></div>
+            <div><dt>Fat</dt><dd id="metaFat">—</dd></div>
+          </dl>
+
+          <p class="showcase__allergens">
+            <span>Allergens</span>
+            <strong id="metaAllergens">—</strong>
+          </p>
+
+          <div class="showcase__buy">
+            <span class="showcase__price" id="metaPrice">—</span>
+            <div class="stepper" role="group" aria-label="Quantity">
+              <button type="button" data-step="-1" aria-label="Decrease quantity">−</button>
+              <span id="qtyValue">1</span>
+              <button type="button" data-step="1" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <button class="btn btn--solid btn--wide" id="addToOrder" type="button">
+            Add to Evening Order
+          </button>
+
+          <p class="showcase__hint">Added plates appear in your evening ledger below.</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════ SANCTUARY -->
+<section class="section section--obsidian" id="sanctuary">
+  <div class="wrap">
+
+    <header class="section__head section__head--dark">
+      <div>
+        <p class="eyebrow" data-reveal>Section Two</p>
+        <h2 class="h2" data-reveal>The Sanctuary</h2>
+        <p class="section__note" data-reveal>
+          Three views of the garden, and four tables to sit at. Each zone carries its own
+          air, its own light, and its own distance from the kitchen.
+        </p>
+      </div>
+      <p class="section__aside" data-reveal>
+        Garden opens at 17:00.<br />Tables are held for fifteen minutes.
+      </p>
+    </header>
+
+    <div class="triptych" id="triptych"></div>
+
+    <div class="zones" id="zones"></div>
+
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ PHILOSOPHY -->
+<section class="section section--paper" id="philosophy">
+  <div class="wrap">
+    <div class="split">
+
+      <figure class="split__figure" data-reveal>
+        <img src="assets/experience/assetsexperiencehead-chef.jpg"
+             alt="The head chef plating in the open kitchen."
+             class="split__img" data-parallax />
+        <figcaption class="split__cap">The pass · 19:00</figcaption>
+      </figure>
+
+      <div class="split__copy">
+        <p class="eyebrow eyebrow--ink" data-reveal>Section Three</p>
+        <h2 class="h2" data-reveal>Culinary Philosophy</h2>
+        <p class="prose" data-reveal>
+          We cook what grows within a day's drive of the table. The garden supplies the fern,
+          the leek and the sorrel; the water three hundred metres away supplies the
+          barramundi and the scallops. What arrives from further afield arrives because
+          there is no honest substitute for it.
+        </p>
+        <p class="prose" data-reveal>
+          The kitchen works on one rule: nothing on the plate should need explaining.
+          If a dish requires a paragraph to make sense, it is not finished.
+        </p>
+
+        <div class="ledger" id="provenance" data-reveal></div>
+
+        <p class="signature" data-reveal>— The Kitchen, Sanur</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════ PRIVATE DINING -->
+<section class="section section--obsidian" id="private">
+  <div class="wrap">
+    <div class="private">
+
+      <div class="private__copy">
+        <p class="eyebrow" data-reveal>Section Four</p>
+        <h2 class="h2" data-reveal>Private Dining</h2>
+        <p class="prose prose--dark" data-reveal>
+          The pavilion seats eight to twenty guests beneath the hanging banyan roots,
+          with a single long table, an open fire, and the kitchen working ten paces away.
+          A set menu is composed with you; service stays out of the conversation.
+        </p>
+
+        <dl class="private__facts" data-reveal>
+          <div><dt>Party size</dt><dd>8 – 20 guests</dd></div>
+          <div><dt>Seating</dt><dd>One long table</dd></div>
+          <div><dt>Lead time</dt><dd>72 hours</dd></div>
+        </dl>
+
+        <button class="btn btn--ghost" id="privateCta" type="button" data-reveal>
+          Pre-select Private Dining
+        </button>
+      </div>
+
+      <figure class="private__figure" data-reveal>
+        <img src="assets/experience/assetsexperienceprivate-dining.jpg"
+             alt="The private dining pavilion set for a long table beneath banyan roots."
+             class="private__img" data-parallax />
+        <figcaption class="private__cap">The Pavilion · Seats 20</figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════ REVIEWS -->
+<section class="section section--paper" id="reviews">
+  <div class="wrap">
+
+    <header class="section__head">
+      <div>
+        <p class="eyebrow eyebrow--ink" data-reveal>Section Five</p>
+        <h2 class="h2" data-reveal>Guest Reviews</h2>
+        <p class="section__note" data-reveal>
+          Four tables, four evenings, recorded as written by guests and left unedited.
+        </p>
+      </div>
+      <p class="section__aside section__aside--ink" data-reveal>
+        Verified visits<br />November — October
+      </p>
+    </header>
+
+    <div class="reviews" id="reviewGrid"></div>
+
+    <div class="policies" id="policies"></div>
+
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════ RESERVATION -->
+<section class="section section--paper section--reserve" id="reserve">
+  <div class="wrap">
+
+    <header class="section__head">
+      <div>
+        <p class="eyebrow eyebrow--ink" data-reveal>Section Six</p>
+        <h2 class="h2" data-reveal>Reserve the Evening</h2>
+        <p class="section__note" data-reveal>
+          Three steps: choose the hour, tell us who is coming, review the table.
+          Your pass is generated at the end and can be printed or sent to the concierge.
+        </p>
+      </div>
+    </header>
+
+    <div class="reserve">
+
+      <!-- ─── sidebar ───────────────────────────────────────────────── -->
+      <aside class="reserve__side" id="reserveSide">
+        <ol class="steps" id="steps">
+          <li class="is-active" data-step-link="1">
+            <span class="steps__num">01</span>
+            <span class="steps__label">The Evening</span>
+          </li>
+          <li data-step-link="2">
+            <span class="steps__num">02</span>
+            <span class="steps__label">Your Details</span>
+          </li>
+          <li data-step-link="3">
+            <span class="steps__num">03</span>
+            <span class="steps__label">Review</span>
+          </li>
+        </ol>
+
+        <div class="summary">
+          <div class="summary__head">
+            <span>Live Evening Ledger</span>
+            <span class="summary__ref" id="sideRef">Draft</span>
+          </div>
+
+          <div class="summary__photo">
+            <img id="sideZoneImg" src="assets/sanctuary/assetssanctuarytable-banyan.jpg"
+                 alt="The selected sanctuary zone." />
+            <span id="sideZoneName">Banyan Roots Canopy</span>
+          </div>
+
+          <dl class="summary__rows">
+            <div><dt>Date</dt><dd id="sideDate">Not selected</dd></div>
+            <div><dt>Seating</dt><dd id="sideTime">Not selected</dd></div>
+            <div><dt>Party</dt><dd id="sideGuests">2 guests</dd></div>
+            <div><dt>Zone</dt><dd id="sideZone">Banyan Roots Canopy</dd></div>
+          </dl>
+
+          <div class="summary__orders">
+            <div class="summary__sub">Pre-ordered plates</div>
+            <ul id="ledgerList" class="ledger-list">
+              <li class="ledger-list__empty">No plates selected yet.</li>
+            </ul>
+          </div>
+
+          <div class="pairing">
+            <div class="pairing__label">
+              <span>Pairing</span>
+              <small id="pairingNote">À la carte service</small>
+            </div>
+            <div class="pairing__opts" id="pairingOpts" role="group" aria-label="Pairing"></div>
+          </div>
+
+          <dl class="summary__totals">
+            <div><dt>Subtotal</dt><dd id="sumSubtotal">—</dd></div>
+            <div><dt>Pairing</dt><dd id="sumPairing">—</dd></div>
+            <div><dt>Service &amp; tax (10%)</dt><dd id="sumService">—</dd></div>
+            <div class="summary__grand"><dt>Total estimate</dt><dd id="sumTotal">—</dd></div>
+            <div class="summary__alt"><dt>&nbsp;</dt><dd id="sumAlt">—</dd></div>
+          </dl>
+        </div>
+      </aside>
+
+      <!-- ─── form ──────────────────────────────────────────────────── -->
+      <div class="reserve__main">
+
+        <!-- STEP 1 -->
+        <div class="panel is-open" data-panel="1">
+          <div class="panel__head">
+            <span class="panel__num">01</span>
+            <div>
+              <h3 class="h3">The Evening</h3>
+              <p>Choose a date, an hour, and the table you would like to sit at.</p>
+            </div>
+          </div>
+
+          <div class="calendar" id="calendar">
+            <div class="calendar__bar">
+              <div class="calendar__month">
+                <span id="calMonth">—</span>
+                <small id="calYear"></small>
+              </div>
+              <div class="calendar__nav">
+                <button type="button" id="calPrev" aria-label="Previous month">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+                </button>
+                <button type="button" id="calNext" aria-label="Next month">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="calendar__days" id="calDays" role="grid" aria-label="Choose a date"></div>
+            <p class="calendar__legend">
+              <i class="dot dot--weekend"></i> Weekend seating
+              <span>·</span>
+              <i class="dot dot--closed"></i> Unavailable
+            </p>
+          </div>
+
+          <h4 class="micro-head">Evening Seating</h4>
+          <div class="seatings" id="seatings" role="group" aria-label="Seating time"></div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="guestCount">Party Size</label>
+              <div class="stepper stepper--lg" role="group" aria-label="Number of guests">
+                <button type="button" id="guestMinus" aria-label="Fewer guests">−</button>
+                <span id="guestValue">2</span>
+                <button type="button" id="guestPlus" aria-label="More guests">+</button>
+              </div>
+              <p class="field__hint">One to twelve guests. Larger parties, please reserve the pavilion.</p>
+            </div>
+
+            <div class="field">
+              <label for="zoneSelect">Sanctuary Zone</label>
+              <select id="zoneSelect" class="select"></select>
+              <p class="field__hint" id="zoneHint">Banyan Roots Canopy · 2 – 6 guests</p>
+            </div>
+          </div>
+
+          <div class="panel__foot">
+            <p class="panel__error" id="step1Error" hidden></p>
+            <button class="btn btn--solid" id="toStep2" type="button">Continue to Details</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="panel" data-panel="2">
+          <div class="panel__head">
+            <span class="panel__num">02</span>
+            <div>
+              <h3 class="h3">Your Details</h3>
+              <p>Only what the concierge needs to hold the table.</p>
+            </div>
+          </div>
+
+          <form class="form" id="guestForm" novalidate>
+            <div class="field" data-field="name">
+              <label for="guestName">Full Name</label>
+              <input type="text" id="guestName" name="name" placeholder="As it should appear on the pass"
+                     autocomplete="name" />
+              <p class="field__error" data-error></p>
+            </div>
+
+            <div class="field" data-field="email">
+              <label for="guestEmail">Email Address</label>
+              <input type="email" id="guestEmail" name="email" placeholder="name@example.com"
+                     autocomplete="email" />
+              <p class="field__error" data-error></p>
+            </div>
+
+            <div class="field" data-field="phone">
+              <label for="guestPhone">Phone or WhatsApp Number</label>
+              <input type="tel" id="guestPhone" name="phone" placeholder="+62 812 0000 0000"
+                     autocomplete="tel" />
+              <p class="field__error" data-error></p>
+            </div>
+          </form>
+
+          <h4 class="micro-head">Dietary &amp; Occasion</h4>
+          <div class="chips" id="dietChips" role="group" aria-label="Dietary and occasion notes"></div>
+          <p class="field__hint field__hint--block">
+            Select as many as apply. The kitchen reads these before service.
+          </p>
+
+          <div class="panel__foot panel__foot--between">
+            <button class="btn btn--text" id="backTo1" type="button">Back</button>
+            <button class="btn btn--solid" id="toStep3" type="button">Review Reservation</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="panel" data-panel="3">
+          <div class="panel__head">
+            <span class="panel__num">03</span>
+            <div>
+              <h3 class="h3">Review</h3>
+              <p>Check the table, then generate the pass.</p>
+            </div>
+          </div>
+
+          <div class="review" id="reviewCard"></div>
+
+          <div class="panel__foot panel__foot--between">
+            <button class="btn btn--text" id="backTo2" type="button">Back</button>
+            <button class="btn btn--solid" id="generatePass" type="button">Confirm and Generate Pass</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════ LOCATION -->
+<section class="section section--obsidian" id="location">
+  <div class="wrap">
+    <div class="location">
+
+      <div class="location__copy">
+        <p class="eyebrow" data-reveal>Section Seven</p>
+        <h2 class="h2" data-reveal>Finding Us</h2>
+
+        <address class="address" data-reveal>
+          <strong>PLANTRESTAURANT</strong>
+          <span>Jl. Danau Tamblingan No. 128</span>
+          <span>Coastal Forest Sanctuary, Sanur</span>
+          <span>Denpasar Selatan, Bali 80228</span>
+        </address>
+
+        <dl class="location__facts" data-reveal>
+          <div><dt>Hours</dt><dd>Open daily · 17:00 – 23:00 WITA</dd></div>
+          <div><dt>Coordinates</dt><dd id="coordText">8°41′24.6″ S · 115°15′47.3″ E</dd></div>
+          <div><dt>Concierge</dt><dd><a href="tel:+6281239004477">+62 812 3900 4477</a></dd></div>
+        </dl>
+
+        <div class="location__actions" data-reveal>
+          <a class="btn btn--ghost" id="mapsBtn" type="button" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Danau+Tamblingan+No.+128,+Sanur,+Denpasar+Selatan,+Bali+80228">
+            Get Directions
+          </a>
+          <a class="btn btn--quiet" id="waBtn" target="_blank" rel="noopener"
+             href="https://wa.me/6281239004477">
+            WhatsApp Concierge
+          </a>
+        </div>
+      </div>
+
+      <figure class="map" data-reveal>
+        <svg class="map__svg" viewBox="0 0 640 520" role="img"
+             aria-label="Illustrated map of the Sanur sanctuary, east of Jl. Danau Tamblingan and four hundred metres from the shoreline.">
+          <defs>
+            <pattern id="mapGrain" width="6" height="6" patternUnits="userSpaceOnUse">
+              <circle cx="1" cy="1" r="0.55" fill="rgba(244,241,234,0.16)"/>
+            </pattern>
+          </defs>
+
+          <rect width="640" height="520" fill="#181A16"/>
+          <rect width="640" height="520" fill="url(#mapGrain)" opacity="0.5"/>
+
+          <!-- shore band -->
+          <path d="M0 96 C 90 84, 140 118, 210 104 C 300 86, 360 120, 440 100 C 510 84, 570 112, 640 96 L 640 0 L 0 0 Z" fill="#111310"/>
+          <path d="M0 96 C 90 84, 140 118, 210 104 C 300 86, 360 120, 440 100 C 510 84, 570 112, 640 96"
+                fill="none" stroke="rgba(244,241,234,0.28)" stroke-width="1.25"/>
+          <text x="24" y="46" fill="#A39E93" font-size="9" letter-spacing="3.4" font-family="'Plus Jakarta Sans',sans-serif">SEA OF BALI</text>
+          <text x="24" y="66" fill="#556341" font-size="8" letter-spacing="2.6" font-family="'Plus Jakarta Sans',sans-serif">COASTAL TREELINE</text>
+
+          <!-- roads -->
+          <path d="M0 250 C 120 240, 240 268, 360 252 C 470 238, 560 262, 640 250" fill="none" stroke="rgba(244,241,234,0.14)" stroke-width="1"/>
+          <path d="M0 366 C 120 356, 250 384, 370 368 C 480 354, 570 378, 640 366" fill="none" stroke="rgba(244,241,234,0.10)" stroke-width="1"/>
+          <path d="M150 0 L 150 520" fill="none" stroke="rgba(244,241,234,0.10)" stroke-width="1"/>
+          <path d="M470 0 L 470 520" fill="none" stroke="rgba(244,241,234,0.10)" stroke-width="1"/>
+
+          <!-- main road -->
+          <path d="M300 96 L 300 520" fill="none" stroke="rgba(244,241,234,0.30)" stroke-width="2"/>
+          <path d="M300 96 L 300 520" fill="none" stroke="#111310" stroke-width="2" stroke-dasharray="14 12"/>
+          <text x="310" y="470" fill="#A39E93" font-size="8.5" letter-spacing="2.4"
+                font-family="'Plus Jakarta Sans',sans-serif"
+                transform="rotate(-90 310 470)">JL. DANAU TAMBLINGAN</text>
+
+          <!-- garden block -->
+          <rect x="330" y="280" width="120" height="96" fill="none" stroke="rgba(85,99,65,0.55)" stroke-width="1"/>
+          <path d="M330 280 L 450 376 M 450 280 L 330 376" stroke="rgba(85,99,65,0.18)" stroke-width="1"/>
+
+          <!-- pin -->
+          <g class="map__pin" id="mapPin" tabindex="0" role="button"
+             aria-label="PLANTRESTAURANT sanctuary · show coordinates">
+            <circle cx="390" cy="328" r="34" fill="none" stroke="rgba(198,151,73,0.34)" stroke-width="1"/>
+            <circle cx="390" cy="328" r="20" fill="none" stroke="rgba(198,151,73,0.55)" stroke-width="1"/>
+            <circle cx="390" cy="328" r="4.5" fill="#C69749"/>
+          </g>
+          <text x="390" y="410" text-anchor="middle" fill="#F4F1EA" font-size="9.5" letter-spacing="3"
+                font-family="'Plus Jakarta Sans',sans-serif">PLANTRESTAURANT</text>
+
+          <!-- coast distance -->
+          <path d="M390 328 L 390 120" stroke="rgba(198,151,73,0.35)" stroke-width="1" stroke-dasharray="3 4"/>
+          <text x="400" y="220" fill="#C69749" font-size="8.5" letter-spacing="2.2"
+                font-family="'Plus Jakarta Sans',sans-serif">400 M</text>
+
+          <!-- scale -->
+          <path d="M40 480 L 140 480" stroke="rgba(244,241,234,0.4)" stroke-width="1"/>
+          <path d="M40 476 L 40 484 M 140 476 L 140 484" stroke="rgba(244,241,234,0.4)" stroke-width="1"/>
+          <text x="40" y="470" fill="#A39E93" font-size="8" letter-spacing="2"
+                font-family="'Plus Jakarta Sans',sans-serif">200 M</text>
+        </svg>
+
+        <div class="map__coords">
+          <span>Coordinates</span>
+          <strong id="mapCoords">8°41′24.6″ S · 115°15′47.3″ E</strong>
+        </div>
+        <figcaption class="map__cap">Sanur · Coastal Forest Sanctuary</figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════════ FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__word">PLANTRESTAURANT</span>
+        <span class="footer__sub">PROTOTYPE</span>
+      </div>
+      <p class="footer__line">
+        An editorial fine-dining sanctuary in the coastal forest of Sanur, Bali.
+        Four garden zones, three seatings, twenty-one plates.
+      </p>
+    </div>
+
+    <div class="footer__cols">
+      <div>
+        <h5>Visit</h5>
+        <p>Jl. Danau Tamblingan No. 128<br />Sanur, Denpasar Selatan<br />Bali 80228</p>
+      </div>
+      <div>
+        <h5>Hours</h5>
+        <p>Daily 17:00 – 23:00 WITA<br />Last seating 20:30<br />Valet from 17:00</p>
+      </div>
+      <div>
+        <h5>Sections</h5>
+        <ul>
+          <li><a href="#menu" data-scroll>Menu Book</a></li>
+          <li><a href="#sanctuary" data-scroll>Sanctuary</a></li>
+          <li><a href="#philosophy" data-scroll>Philosophy</a></li>
+          <li><a href="#private" data-scroll>Private Dining</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+6281239004477">+62 812 3900 4477</a></li>
+          <li><a href="https://wa.me/6281239004477" target="_blank" rel="noopener">WhatsApp Concierge</a></li>
+          <li><a href="mailto:concierge@plantrestaurant.com">concierge@plantrestaurant.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__base">
+      <span>© <span id="year">2026</span> PLANTRESTAURANT. All rights reserved.</span>
+      <span>Sanur, Bali · Indonesia</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════ LEDGER DOCK -->
+<button class="dock" id="dock" type="button" aria-label="Review your evening order">
+  <span class="dock__label">Evening Ledger</span>
+  <span class="dock__count" id="dockCount">0</span>
+  <span class="dock__total" id="dockTotal">—</span>
+</button>
+
+<!-- ═════════════════════════════════════════════════════ MENU BROCHURE -->
+<div class="modal" id="brochureModal" aria-hidden="true" role="dialog" aria-modal="true"
+     aria-labelledby="brochureTitle">
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__box modal__box--brochure">
+    <button class="modal__x" data-close type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <div class="modal__head">
+      <p class="eyebrow eyebrow--ink">The Printed Edition</p>
+      <h3 class="h3" id="brochureTitle">PLANTRESTAURANT Menu Book</h3>
+      <p>Twenty-one plates, six chapters, one evening. Available as a high-resolution file
+         or a printable brochure.</p>
+    </div>
+
+    <div class="brochure-view">
+      <img id="brochureImg" src="assets/brochure/plantrestaurant-menu-book.jpg"
+           alt="The PLANTRESTAURANT printed menu book, photographed on a dark table." />
+      <div class="brochure-fallback" id="brochureFallback" hidden aria-hidden="true">
+        <span class="bf__rule"></span>
+        <span class="bf__word">PLANTRESTAURANT</span>
+        <span class="bf__sub">PROTOTYPE</span>
+        <span class="bf__rule"></span>
+        <span class="bf__mid">The Menu Book</span>
+        <span class="bf__meta">Six Chapters · Twenty-One Plates</span>
+        <span class="bf__foot">Sanur, Bali</span>
+      </div>
+    </div>
+
+    <div class="modal__actions">
+      <a class="btn btn--solid" id="downloadBook" href="assets/brochure/plantrestaurant-menu-book.jpg"
+         download="PLANTRESTAURANT-Menu-Book.jpg">Download Menu Book (.JPG)</a>
+      <button class="btn btn--outline" id="printBrochure" type="button">Print Menu Brochure</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════ RESERVATION PASS -->
+<div class="modal" id="passModal" aria-hidden="true" role="dialog" aria-modal="true"
+     aria-labelledby="passTitle">
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__box modal__box--pass">
+    <button class="modal__x" data-close type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <article class="pass" id="passCard">
+      <div class="pass__frame">
+        <header class="pass__head">
+          <div class="pass__brand">
+            <span class="pass__word" id="passTitle">PLANTRESTAURANT</span>
+            <span class="pass__sub">PROTOTYPE</span>
+          </div>
+          <div class="pass__kind">
+            <span>Reservation Pass</span>
+            <strong id="passRef">#PLT-0000</strong>
+          </div>
+        </header>
+
+        <div class="pass__rule"></div>
+
+        <p class="pass__lede" id="passLede">An evening at the sanctuary is confirmed.</p>
+
+        <div class="pass__grid">
+          <div class="pass__block">
+            <h6>Guest Details</h6>
+            <dl>
+              <div><dt>Name</dt><dd id="passName">—</dd></div>
+              <div><dt>Email</dt><dd id="passEmail">—</dd></div>
+              <div><dt>Phone</dt><dd id="passPhone">—</dd></div>
+              <div><dt>Notes</dt><dd id="passNotes">—</dd></div>
+            </dl>
+          </div>
+
+          <div class="pass__block">
+            <h6>Reservation Details</h6>
+            <dl>
+              <div><dt>Date</dt><dd id="passDate">—</dd></div>
+              <div><dt>Time</dt><dd id="passTime">—</dd></div>
+              <div><dt>Table Zone</dt><dd id="passZone">—</dd></div>
+              <div><dt>Party Size</dt><dd id="passParty">—</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="pass__block pass__block--full">
+          <h6>Pre-Ordered Plates</h6>
+          <ul class="pass__plates" id="passPlates"></ul>
+        </div>
+
+        <div class="pass__totals">
+          <div><span>Pairing</span><strong id="passPairing">—</strong></div>
+          <div><span>Service &amp; tax (10%)</span><strong id="passService">—</strong></div>
+          <div class="pass__grand"><span>Total estimate</span><strong id="passTotal">—</strong></div>
+          <div class="pass__alt"><span>&nbsp;</span><strong id="passAlt">—</strong></div>
+        </div>
+
+        <div class="pass__rule pass__rule--thin"></div>
+
+        <footer class="pass__foot">
+          <div>
+            <span class="pass__foot-label">The Sanctuary</span>
+            <span>Jl. Danau Tamblingan No. 128, Sanur<br />Denpasar Selatan, Bali 80228</span>
+          </div>
+          <div>
+            <span class="pass__foot-label">Service</span>
+            <span>Daily 17:00 – 23:00 WITA<br />Concierge +62 812 3900 4477</span>
+          </div>
+          <div class="pass__foot-mark">
+            <span>Please present this pass at arrival.</span>
+            <span class="pass__tiny" id="passIssued">—</span>
+          </div>
+        </footer>
+      </div>
+    </article>
+
+    <div class="pass__actions">
+      <button class="btn btn--solid" id="printPass" type="button">Print / Save as PDF</button>
+      <button class="btn btn--outline" id="copyCode" type="button">Copy Booking Code</button>
+      <button class="btn btn--ghost" id="sendWhatsapp" type="button">Send via WhatsApp Concierge</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════ TOAST -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ═════════════════════════════════════════════════════════════ SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
